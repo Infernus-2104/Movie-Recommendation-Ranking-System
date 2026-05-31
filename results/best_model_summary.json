@@ -1,0 +1,13 @@
+{
+  "best_model": "Random Forest",
+  "selection_metric": "Lowest RMSE",
+  "metrics": {
+    "model": "Random Forest",
+    "RMSE": 0.9444364296016282,
+    "MAE": 0.7441976951328773,
+    "R2": 0.2960667271740869,
+    "Precision@10": 0.6748022185190797,
+    "Recall@10": 0.7206596585579541,
+    "NDCG@10": 0.8846292329008709
+  }
+}

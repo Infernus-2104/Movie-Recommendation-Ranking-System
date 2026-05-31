@@ -1,0 +1,13 @@
+{
+  "number_of_users": 943,
+  "number_of_movies": 1682,
+  "number_of_ratings": 100000,
+  "global_average_rating": 3.5299,
+  "rating_distribution": {
+    "1": 6110,
+    "2": 11370,
+    "3": 27145,
+    "4": 34174,
+    "5": 21201
+  }
+}
